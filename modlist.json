@@ -6,14 +6,14 @@
 	"mods": [
 		{
 			"type": "mod",
-			"version": "2.5.0",
+			"version": "2.5.5",
 			"name": "SeamlessInteriors",
 			"displayName": "Seamless Interiors",
 			"author": "Hamsi Buglama",
 			"previousAuthors": "",
 			"released": "2026-07-10",
-			"updated": "2026-11-09",
-			"downloadURL": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.0/SeamlessInteriors.dll",
+			"updated": "2026-11-28",
+			"downloadURL": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.5/SeamlessInteriors.dll",
 			"modURL": "https://github.com/karsontr13/TLD-Seamless-Interiors",
 			"description": "A massive overhaul mod developed for The Long Dark that aims to integrate all interior buildings directly into the open world without any loading screens. Walk through doors seamlessly and experience the interior and exterior as one unified environment.",
 			"tags": "seamless overhaul immersion",
@@ -28,7 +28,10 @@
 			"images": [
 				"https://raw.githubusercontent.com/karsontr13/TLD-Mod-List/main/SeamlessInteriors.PNG"
 			],
-			"dependencies": [],
+			"dependencies": [
+				"ModData",
+				"ComplexLogger"
+			],
 			"status": {
 				"working": true,
 				"beta": true,
