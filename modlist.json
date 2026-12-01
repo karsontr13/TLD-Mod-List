@@ -26,7 +26,7 @@
 				"tftft"
 			],
 			"images": [
-				"https://raw.githubusercontent.com/karsontr13/TLD-Seamless-Interiors/main/CoverImage.png?v=2"
+				"https://raw.githubusercontent.com/karsontr13/TLD-Seamless-Interiors/main/CoverImage.png"
 			],
 			"dependencies": [
 				"ModData",
