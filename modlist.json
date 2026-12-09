@@ -36,7 +36,7 @@
 			],
 			"status": {
 				"working": true,
-				"beta": true,
+				"beta": false,
 				"patchnotes": "Initial Release",
 				"notes": "This mod is very early in development. Even after testing, it may contain bugs that haven't been discovered yet. You can use it with your primary/master save files, but be sure to back up your files. Please consider the risks before installing.\n\nThere is a high risk of conflicts with other mods that modify the structure or interior of buildings. It has not yet been tested with other custom interior mods.",
 				"issues": ""
