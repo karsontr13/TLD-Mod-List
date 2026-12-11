@@ -137,6 +137,52 @@
 			},
 			"aliases": [],
 			"replaces": []
+		},
+		{
+			"type": "mod",
+			"version": "1.0.0",
+			"name": "SeamlessOutdoors",
+			"displayName": "Seamless Outdoors",
+			"author": "Hamsi Buglama",
+			"previousAuthors": "",
+			"released": "2026-12-11",
+			"updated": "",
+			"downloadURL": "https://github.com/karsontr13/TLD-Seamless-Outdoors/releases/download/v1.0.0/SeamlessOutdoors.dll",
+			"modURL": "https://github.com/karsontr13/TLD-Seamless-Outdoors",
+			"description": "A snow mod for The Long Dark. Snow really piles up: it builds with every snowfall, melts in the sun, keeps the tracks of whoever walks through it, and changes how you survive.",
+			"tags": "",
+			"categories": [
+				"Gameplay",
+				"Overhaul"
+			],
+			"gameversion": [
+				"vanilla",
+				"tftft"
+			],
+			"images": [
+				"https://raw.githubusercontent.com/karsontr13/TLD-Seamless-Outdoors/7e8af2bfd32d2c1cb71c266383b0740ea607125f/CoverImage.png"
+			],
+			"dependencies": [
+				"ModSettings",
+				"ModComponent"
+			],
+			"status": {
+				"working": true,
+				"beta": false,
+				"patchnotes": "Details On Github",
+				"notes": "Work in progress. The mod is demanding. If the game stutters, lower the quality preset in Mod Options.",
+				"issues": ""
+			},
+			"testedon": {
+				"tldversion": "2.61",
+				"mlversion": "0.7.2"
+			},
+			"updater": {
+				"enable": true,
+				"downloads": []
+			},
+			"aliases": [],
+			"replaces": []
 		}
 	]
 }
